@@ -74,7 +74,7 @@ jobs:
             --enable-libvpx \
             --disable-everything \
             --enable-protocol=file \
-            --enable-demuxer=mov,matroska,gif,apng,image2,image_webp_pipe,image_png_pipe,image_jpeg_pipe \
+            --enable-demuxer=mov,matroska,gif,apng,image2,image_webp_pipe,image_png_pipe,image_jpeg_pipe,yuv4mpegpipe \
             --enable-muxer=webm,matroska,apng,image2 \
             --enable-decoder=h264,hevc,vp8,vp9,libvpx_vp9,libvpx_vp8,av1,gif,apng,png,webp,mjpeg,rawvideo \
             --enable-encoder=libvpx_vp9,png \
