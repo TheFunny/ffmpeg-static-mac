@@ -64,7 +64,9 @@ jobs:
             --disable-programs \
             --disable-doc \
             --disable-network \
-            --disable-avdevice \
+            --enable-avdevice \
+            --disable-indevs \
+            --disable-outdevs \
             --disable-debug \
             --disable-videotoolbox \
             --disable-audiotoolbox \
@@ -89,7 +91,7 @@ jobs:
             -mmacosx-version-min=11.0 \
             -I/tmp/prefix/include \
             -L/tmp/prefix/lib \
-            -lavformat -lavcodec -lavfilter -lswscale -lswresample -lavutil -lvpx \
+            -lavdevice -lavformat -lavcodec -lavfilter -lswscale -lswresample -lavutil -lvpx \
             -lz -liconv -lpthread -lm
           otool -L /tmp/smoke
           /tmp/smoke
